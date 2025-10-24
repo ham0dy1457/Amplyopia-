@@ -1,15 +1,16 @@
 /* Base styles - Eye-friendly color scheme */
 :root {
-    --bg: #FFF9E6; /* Cream / Warm Light Yellow - Main background */
-    --bg-elev: #C8E6C9; /* Soft Mint Green - Elevated backgrounds */
-    --text: #4A4A4A; /* Soft Charcoal Gray - Text color */
-    --muted: #9EAD7F; /* Muted Olive Green - Secondary text */
-    --primary: #9EAD7F; /* Muted Olive Green - Primary color */
-    --primary-600: #7A8A5F; /* Darker olive for hover states */
-    --border: #9EAD7F; /* Muted Olive Green - Borders */
-    --card: #FAD5A5; /* Warm Peach - Card backgrounds */
-    --accent: #FAD5A5; /* Warm Peach - Accent highlights */
+    --bg: #EAF6FF; /* Very Light Sky Blue - Main background */
+    --bg-elev: #D0E8FF; /* Soft Light Blue - Elevated backgrounds */
+    --text: #3A4A5A; /* Muted Dark Slate Blue - Text color */
+    --muted: #7B9CB5; /* Muted Steel Blue - Secondary text */
+    --primary: #7B9CB5; /* Muted Steel Blue - Primary color */
+    --primary-600: #587C9B; /* Slightly darker blue for hover states */
+    --border: #A2C3DA; /* Gentle Blue Gray - Borders */
+    --card: #CFE9FF; /* Soft Powder Blue - Card backgrounds */
+    --accent: #A2D2FF; /* Light Azure Blue - Accent highlights */
 }
+
 
 * { box-sizing: border-box; }
 html, body { height: 100%; }
